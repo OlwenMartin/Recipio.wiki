@@ -7,7 +7,7 @@ API version 24 (Nougat)
 - Page connexion/inscription - Samia
 - Page d'ajout/modification - Olwen
 - Page de consultation - Olwen
-- Données de test/firebase - Francis
+- Données de test/firebase - Francis 
 - Page de recherche - Francis
 
 Une branche par fonctionnalité 
