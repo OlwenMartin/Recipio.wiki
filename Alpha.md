@@ -1,4 +1,4 @@
-# Rapport sur la version alpha de Recipio.
+# Rapport avancement
 
 - Page accueil - Samia
 - Page connexion/inscription - Samia
