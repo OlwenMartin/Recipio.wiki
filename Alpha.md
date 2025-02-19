@@ -1,3 +1,6 @@
+# Version de l'API visée
+API version 24 (Nougat)
+
 # Rapport avancement
 
 - Page accueil - Samia
