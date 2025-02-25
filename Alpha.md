@@ -1,8 +1,11 @@
 # Version de l'API visée
 
 Pixel 2 : 5.0 1080x1920 420dpi
+
 Android 7.0 x86
+
 4096 Mb de Ram
+
 6144 Mb de stockage
 
 API version 24 (Nougat)
