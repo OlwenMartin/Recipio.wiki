@@ -1,18 +1,23 @@
 # Version de l'API visée
 
+Pixel 2 : 5.0 1080x1920 420dpi
+Android 7.0 x86
+4096 Mb de Ram
+6144 Mb de stockage
+
 API version 24 (Nougat)
 
 # Rapport avancement
 
+On s'est concentré sur la réalisation visuel des pages et la navigation entre elles
+
 - Page accueil - Samia
 - Page connexion/inscription - Samia
 - Page d'ajout/modification - Olwen
-- Page de consultation - Olwen
-- Données de test/firebase - Francis✅
+- Page de consultation - Olwen ✅
+- Données de test/firebase - Francis ✅
 - Page de recherche - Francis
 
-Une branche par fonctionnalité
-Nom de branche : nomFonctionnalité-nomProgrammeur
 
 # Modifications
 
