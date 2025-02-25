@@ -20,8 +20,8 @@ On s'est répartis le travail de tel manière :
 
 - Page accueil - Samia
 - Page connexion/inscription - Samia
-- Page d'ajout/modification - Olwen : lien vers la page ModifyScreen dans la BottomAppBar avec une recette vide = Ajout / page de modification d'une recette est consultable mais modification pour l'instant impossible et lien de consultation vers modification impossible.
-- Page de consultation - Olwen : Affiche la recette passée en paramètre de RecipeScreen avec également des boutons pour passer la recette en favoris et pour aller vers la modification. Pour l'instant ceux ci ne fonctionne pas.
+- Page d'ajout/modification - Olwen : lien vers la page ModifyScreen dans la BottomAppBar avec une recette vide = Ajout / page de modification d'une recette est consultable mais modification pour l'instant impossible.
+- Page de consultation - Olwen : Affiche la recette passée en paramètre de RecipeScreen avec également des boutons pour passer la recette en favoris et pour aller vers la modification. Pour l'instant le bouton favoris ne met pas a jour la recette mais change selon son paramètre isFavorite.
 - Données de test/firebase - Francis ✅
 - Page de recherche - Francis
 
