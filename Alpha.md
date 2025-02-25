@@ -30,6 +30,28 @@ On s'est répartis le travail de tel manière :
 - Implémentation d'un seeder - Francis ✅
 - Stocker les images dans firebase ❌
 
+#Samia
+1. Page Splash (Page de démarrage)
+   Aucun changement prévu.
+
+2. Page de connexion
+   Style : Modification de la police du titre et quelques ajustements visuels.
+   Fonctionnalités à coder : Implémentation du bouton "Se connecter".
+
+3. Page d'inscription
+   Style : Modification de la police du titre et quelques ajustements visuels.
+   Fonctionnalités à coder : Implémentation du bouton "S'inscrire".
+
+4. Page d'accueil
+   Style : Réajustements et modifications à prévoir.
+   Fonctionnalités à coder :
+     - Navigation vers la page des recettes récentes.
+     - Navigation vers la page des favoris.
+     - Affichage et déroulement de la liste de toutes les recettes.
+     - Ajout d’une recette.
+     - Accès aux paramètres du compte.
+     - Redirection de la section filtres par défaut vers la page de recherche avec le filtre appliqué.
+
 # Modifications
 
 modifications mineurs au niveau du l'apparence de l'interface graphique. voir le figma :
