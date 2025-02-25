@@ -9,7 +9,10 @@ API version 24 (Nougat)
 - Page d'ajout/modification - Olwen
 - Page de consultation - Olwen
 - Données de test/firebase - Francis✅
-- Page de recherche - Francis
+- Page de recherche - Francis✅
+- Principe de navigation - Francis✅
+- V01 du header - Francis✅
+- V01 du footer - Francis✅
 
 Une branche par fonctionnalité
 Nom de branche : nomFonctionnalité-nomProgrammeur
