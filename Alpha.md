@@ -28,7 +28,7 @@ On s'est répartis le travail de tel manière :
 - V01 du header - Francis ✅
 - V01 du footer - Francis ✅
 - Implémentation d'un seeder - Francis ✅
-- Stocker les images dans firebase
+- Stocker les images dans firebase ❌
 
 # Modifications
 
