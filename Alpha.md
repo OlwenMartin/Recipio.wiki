@@ -14,13 +14,16 @@ API version 24 (Nougat)
 
 On s'est concentré sur la réalisation visuel des pages et la navigation entre elles
 
+On a mis en place un NavHost et navController dans le fichier principal RecipeApp. Ce fichier contient aussi le BottomApp bar contanant pour l'instant des boutons pour tester la navigation vers les différentes pages.
+
+On s'est répartis le travail de tel manière : 
+
 - Page accueil - Samia
 - Page connexion/inscription - Samia
-- Page d'ajout/modification - Olwen
-- Page de consultation - Olwen ✅
+- Page d'ajout/modification - Olwen : lien vers la page ModifyScreen dans la BottomAppBar avec une recette vide = Ajout / page de modification d'une recette est consultable mais modification pour l'instant impossible et lien de consultation vers modification impossible.
+- Page de consultation - Olwen : Affiche la recette passée en paramètre de RecipeScreen avec également des boutons pour passer la recette en favoris et pour aller vers la modification. Pour l'instant ceux ci ne fonctionne pas.
 - Données de test/firebase - Francis ✅
 - Page de recherche - Francis
-
 
 # Modifications
 
