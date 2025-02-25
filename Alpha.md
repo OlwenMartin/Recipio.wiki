@@ -1,21 +1,32 @@
 # Version de l'API visée
 
+Pixel 2 : 5.0 1080x1920 420dpi
+
+Android 7.0 x86
+
+4096 Mb de Ram
+
+6144 Mb de stockage
+
 API version 24 (Nougat)
 
 # Rapport avancement
 
+On s'est concentré sur la réalisation visuel des pages et la navigation entre elles
+
+On a mis en place un NavHost et navController dans le fichier principal RecipeApp. Ce fichier contient aussi le BottomApp bar contanant pour l'instant des boutons pour tester la navigation vers les différentes pages.
+
+On s'est répartis le travail de tel manière :
+
 - Page accueil - Samia
 - Page connexion/inscription - Samia
-- Page d'ajout/modification - Olwen
-- Page de consultation - Olwen
-- Données de test/firebase - Francis✅
+- Page d'ajout/modification - Olwen : lien vers la page ModifyScreen dans la BottomAppBar avec une recette vide = Ajout / page de modification d'une recette est consultable mais modification pour l'instant impossible.
+- Page de consultation - Olwen : Affiche la recette passée en paramètre de RecipeScreen avec également des boutons pour passer la recette en favoris et pour aller vers la modification. Pour l'instant le bouton favoris ne met pas a jour la recette mais change selon son paramètre isFavorite.
+- Données de test/firebase - Francis ✅
 - Page de recherche - Francis✅
 - Principe de navigation - Francis✅
 - V01 du header - Francis✅
 - V01 du footer - Francis✅
-
-Une branche par fonctionnalité
-Nom de branche : nomFonctionnalité-nomProgrammeur
 
 # Modifications
 
