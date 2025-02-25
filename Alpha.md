@@ -23,10 +23,12 @@ On s'est répartis le travail de tel manière :
 - Page d'ajout/modification - Olwen : lien vers la page ModifyScreen dans la BottomAppBar avec une recette vide = Ajout / page de modification d'une recette est consultable mais modification pour l'instant impossible.
 - Page de consultation - Olwen : Affiche la recette passée en paramètre de RecipeScreen avec également des boutons pour passer la recette en favoris et pour aller vers la modification. Pour l'instant le bouton favoris ne met pas a jour la recette mais change selon son paramètre isFavorite.
 - Données de test/firebase - Francis ✅
-- Page de recherche - Francis✅
-- Principe de navigation - Francis✅
-- V01 du header - Francis✅
-- V01 du footer - Francis✅
+- Page de recherche - Francis ⚠ Il reste à faire en sorte que l'on puisse cliquer sur la recette pour aller sur la page de consultation
+- Principe de navigation - Francis ✅
+- V01 du header - Francis ✅
+- V01 du footer - Francis ✅
+- Implémentation d'un seeder - Francis ✅
+- Stocker les images dans firebase
 
 # Modifications
 
