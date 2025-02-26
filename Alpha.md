@@ -18,8 +18,23 @@ On a mis en place un NavHost et navController dans le fichier principal RecipeAp
 
 On s'est répartis le travail de tel manière :
 
-- Page accueil - Samia
-- Page connexion/inscription - Samia
+- Page Splash (Page de démarrage)
+   Aucun changement prévu. - Samia
+- Page de connexion
+   Style : Modification de la police du titre et quelques ajustements visuels.
+   Fonctionnalités à coder : Implémentation du bouton "Se connecter". - Samia
+- Page d'inscription
+   Style : Modification de la police du titre et quelques ajustements visuels.
+   Fonctionnalités à coder : Implémentation du bouton "S'inscrire". - Samia
+- Page d'accueil
+   Style : Réajustements et modifications à prévoir.
+   Fonctionnalités à coder :
+     - Navigation vers la page des recettes récentes.
+     - Navigation vers la page des favoris.
+     - Affichage et déroulement de la liste de toutes les recettes.
+     - Ajout d’une recette.
+     - Accès aux paramètres du compte.
+     - Redirection de la section filtres par défaut vers la page de recherche avec le filtre appliqué. - Samia
 - Page d'ajout/modification - Olwen : lien vers la page ModifyScreen dans la BottomAppBar avec une recette vide = Ajout / page de modification d'une recette est consultable mais modification pour l'instant impossible.
 - Page de consultation - Olwen : Affiche la recette passée en paramètre de RecipeScreen avec également des boutons pour passer la recette en favoris et pour aller vers la modification. Pour l'instant le bouton favoris ne met pas a jour la recette mais change selon son paramètre isFavorite.
 - Données de test/firebase - Francis ✅
@@ -29,28 +44,6 @@ On s'est répartis le travail de tel manière :
 - V01 du footer - Francis ✅
 - Implémentation d'un seeder - Francis ✅
 - Stocker les images dans firebase ❌
-
-#Samia
-1. Page Splash (Page de démarrage)
-   Aucun changement prévu.
-
-2. Page de connexion
-   Style : Modification de la police du titre et quelques ajustements visuels.
-   Fonctionnalités à coder : Implémentation du bouton "Se connecter".
-
-3. Page d'inscription
-   Style : Modification de la police du titre et quelques ajustements visuels.
-   Fonctionnalités à coder : Implémentation du bouton "S'inscrire".
-
-4. Page d'accueil
-   Style : Réajustements et modifications à prévoir.
-   Fonctionnalités à coder :
-     - Navigation vers la page des recettes récentes.
-     - Navigation vers la page des favoris.
-     - Affichage et déroulement de la liste de toutes les recettes.
-     - Ajout d’une recette.
-     - Accès aux paramètres du compte.
-     - Redirection de la section filtres par défaut vers la page de recherche avec le filtre appliqué.
 
 # Modifications
 
