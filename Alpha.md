@@ -31,12 +31,18 @@ On s'est répartis le travail de tel manière :
    Fonctionnalités à coder :
      - Navigation vers la page des recettes récentes.
      - Navigation vers la page des favoris.
-     - Affichage et déroulement de la liste de toutes les recettes.
+     - Affichage et déroulement de la liste de toutes les recettes et lien vers page consultation depuis celle-ci.
      - Ajout d’une recette.
      - Accès aux paramètres du compte.
      - Redirection de la section filtres par défaut vers la page de recherche avec le filtre appliqué. - Samia
-- Page d'ajout/modification - Olwen : lien vers la page ModifyScreen dans la BottomAppBar avec une recette vide = Ajout / page de modification d'une recette est consultable mais modification pour l'instant impossible.
-- Page de consultation - Olwen : Affiche la recette passée en paramètre de RecipeScreen avec également des boutons pour passer la recette en favoris et pour aller vers la modification. Pour l'instant le bouton favoris ne met pas a jour la recette mais change selon son paramètre isFavorite.
+- Page d'ajout/modification - Olwen : lien vers la page ModifyScreen dans la BottomAppBar avec une recette vide = Ajout / page de modification d'une recette est consultable. 
+Fonctionnalités à coder : 
+     - modification de la recette et mise à jour de celle ci (lien firebase).
+- Page de consultation - Olwen : Affiche la recette passée en paramètre de RecipeScreen avec également des boutons pour passer la recette en favoris et pour aller vers la modification. 
+Fonctionnalités à coder :  
+     - bouton favoris qui met pas a jour la recette.
+     - modification nombre personnes via flèches + mis à jour quantité des ingrédients.
+     
 - Données de test/firebase - Francis ✅
 - Page de recherche - Francis ⚠ Il reste à faire en sorte que l'on puisse cliquer sur la recette pour aller sur la page de consultation
 - Principe de navigation - Francis ✅
