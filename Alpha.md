@@ -49,7 +49,7 @@ Fonctionnalités à coder :
 - V01 du header - Francis ✅
 - V01 du footer - Francis ✅
 - Implémentation d'un seeder - Francis ✅
-- Stocker les images dans firebase ❌
+- Stocker les recettes dans firebase ❌
 
 # Modifications
 
