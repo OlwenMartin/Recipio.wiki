@@ -28,6 +28,12 @@ Samia :
 Francis : 
 
 
+# Fonctionalité à faire
+- Modification fonctionnelle + retour sur page de recette aprés confirmation de modification ou sur home si suppression.
+- Ajout au favoris fonctionel
+- Retour à la page home après ajout d'un nouvelle recette.
+- Retour à la page de connection après inscription.
+
 # Modifications
 
 
