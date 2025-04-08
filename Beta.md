@@ -18,7 +18,12 @@ On peut changer le nombre de personnes ce qui change la quantité de chaque ingr
 Le bouton favoris est bien modifié lorsque l'on clique dessus.
 
 Samia : 
-
+- Implémentation de l’authentification: permettre à un utilisateur de se créer un compte et de se connecter.
+- Gestion de la récupération des recettes (pour les recettes récentes, favorites et toutes les recettes)
+- Écran d’accueil (HomeScreen) : affichage des sections "Récents", "Favoris" et "Toutes les recettes", avec navigation vers les écrans correspondants.
+- Implémentation de la page d’affichage des recettes favorites (FavoriteRecipesScreen) : les recettes favorites dee l'utilisateur connecté sont récupérées et affichées dans une grille. Un message s'affiche si aucune recette n’est favorite.
+- Implémentation de l’écran des recettes récentes : affichage des 8 dernières recettes ajoutées.
+- Implémentation de l’écran listant toutes les recettes disponibles.
 
 Francis : 
 
