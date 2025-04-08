@@ -29,6 +29,7 @@ Francis :
 
 
 # Fonctionalités à faire
+- Possibilité d'utiliser la camera pour les photos des recettes.
 - Modification fonctionnelle + retour sur page de recette aprés confirmation de modification ou sur home si suppression.
 - Ajout au favoris fonctionel
 - Retour à la page home après ajout d'un nouvelle recette.
