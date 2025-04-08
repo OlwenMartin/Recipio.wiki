@@ -24,13 +24,15 @@ Samia :
 - Implémentation de la page d’affichage des recettes favorites (FavoriteRecipesScreen) : les recettes favorites dee l'utilisateur connecté sont récupérées et affichées dans une grille. Un message s'affiche si aucune recette n’est favorite.
 - Implémentation de l’écran des recettes récentes : affichage des 8 dernières recettes ajoutées.
 - Implémentation de l’écran listant toutes les recettes disponibles.
+- Modification fonctionnelle + retour sur page de recette aprés confirmation de modification
 
 Francis : 
 
 
 # Fonctionalités à faire
 - Possibilité d'utiliser la camera pour les photos des recettes.
-- Modification fonctionnelle + retour sur page de recette aprés confirmation de modification ou sur home si suppression.
+- Update la recette sur la page de la recette après Modification.
+- Suppression fonctionnelle et retour sur home si suppression.
 - Ajout au favoris fonctionel
 - Retour à la page home après ajout d'un nouvelle recette.
 - Retour à la page de connection après inscription.
