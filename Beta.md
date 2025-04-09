@@ -58,3 +58,79 @@ Francis :
 
 Abandon du scrolling sans toucher l'écran via le capteur de mouvement.
 Possibilité de le faire via la caméra malgrès sa consommation énergétique.
+
+# Retour tests 
+
+- Vérifier l'input de   quantité des ingrédients
+- Bouton   valider en bas de la recette
+- bug ingrédients
+- redirection après sign up et   ajout recette
+- ne pas se connecter à chaque fois     
+- Textfield modifiable même quand on est pas en mode édition
+- Bug du   time,
+- ajouter trigger pour descendre le clavier lorsqu'on appuie ailleur que   sur le clavier
+- Clavier cache ce que l'on écrit
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
