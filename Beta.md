@@ -52,6 +52,7 @@ Francis :
 - Petit bug dans l'affichage des ingrédient (consultation recette)
 - Vérifier avec le prof s'il est préférable de passer le navController partout ou si on devrait passer le contenu du onClick
 - Éviter à l'utilisateur de se connecter à chaque ouverture de l'application
+- Bug lorsque l'on efface le temps
 
 # Modifications
 
