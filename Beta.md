@@ -37,5 +37,6 @@ Francis :
 - Retour à la page de connection après inscription.
 
 # Modifications
-
+Abandon du scrolling sans toucher l'écran via le capteur de mouvement.
+Possibilité de le faire via la caméra malgrès sa consommation énergétique.
 
