@@ -1,5 +1,5 @@
 - Possibilité d'utiliser la camera pour les photos des recettes.
-- Suppression fonctionnelle et retour sur home si suppression.
+- Suppression fonctionnelle et retour sur home si suppression.✅
 - Retour à la page home après ajout d'un nouvelle recette. ✅
 - Retour à la page de connection après inscription.
 - On ne peut pas mettre d'accents dans l'ajout de recette ✅
@@ -17,7 +17,7 @@
 - Rester connecter
 - Se déconnecter
 - Page de Paramètres
-- Suppresion d'une recette
+- Suppresion d'une recette✅
 
 
 # Francis
