@@ -10,6 +10,16 @@
 - Petit bug dans l'affichage des ingrédient (consultation recette)
 - Vérifier avec le prof s'il est préférable de passer le navController partout ou si on devrait passer le contenu du onClick
 
+# Samia 
+- Clean code (Home ✅, Sign up, login, modifier, Recettes Récentes, Favorites, all recipes)
+- Récupérer les recettes récentes selon la date d'ajout ✅
+- Synchronisation des recettes Après l'ajout??????
+- Rester connecter
+- Se déconnecter
+- Page de Paramètres
+- Suppresion d'une recette
+
+
 # Francis
 
 - Possibilité d'utiliser la camera pour les photos des recettes.
