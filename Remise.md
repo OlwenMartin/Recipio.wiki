@@ -14,11 +14,14 @@
 - Clean code (Home ✅, Sign up, login ✅ , modifier, Recettes Récentes, Favorites, all recipes)
 - Récupérer les recettes récentes selon la date d'ajout ✅
 - Synchronisation des recettes Après l'ajout ✅
-- sauvegarde ou la mise à jour des ingrédients dans l' app (les ingrédients ne s'affichent jamais pourtant ils sont bien enregistrés dans firebase)
+- sauvegarde ou la mise à jour des ingrédients dans l' app (les ingrédients ne s'affichent jamais pourtant ils sont bien enregistrés dans firebase) ✅
+- Assistant(?) ✅
+- Suppresion d'une recette ✅
+- Améliorer l'Assistant sans passer par une API
 - Rester connecter
 - Se déconnecter
 - Page de Paramètres
-- Suppresion d'une recette✅
+
 
 
 # Francis
