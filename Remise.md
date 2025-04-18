@@ -17,12 +17,11 @@
 - sauvegarde ou la mise à jour des ingrédients dans l' app (les ingrédients ne s'affichent jamais pourtant ils sont bien enregistrés dans firebase) ✅
 - Assistant(?) ✅
 - Suppresion d'une recette ✅
-- Améliorer l'Assistant sans passer par une API
 - Rester connecter 
 - Se déconnecter ✅
 - Page de Paramètres ✅
-
-
+     - Mode sombre (?)
+     - Notifications (?)
 
 # Francis
 
