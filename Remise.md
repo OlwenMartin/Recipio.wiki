@@ -11,13 +11,14 @@
 - Vérifier avec le prof s'il est préférable de passer le navController partout ou si on devrait passer le contenu du onClick
 
 # Samia 
-- Clean code (Home ✅, Sign up, login ✅ , modifier, Recettes Récentes, Favorites, all recipes)
+- Clean code (Home , Sign up, login  , modifier, Recettes Récentes, Favorites, all recipes)
 - Récupérer les recettes récentes selon la date d'ajout ✅
 - Synchronisation des recettes Après l'ajout ✅
 - Petit bug dans l'affichage des ingrédient (consultation recette)✅
 - Assistant(?) ✅
 - Suppresion d'une recette ✅
-- Rester connecter 
+- Rester connecter ✅
+- Retour à la page de connection après inscription. ✅
 - Se déconnecter ✅
 - Page de Paramètres ✅
      - Mode sombre (?)
