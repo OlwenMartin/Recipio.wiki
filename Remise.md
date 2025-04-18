@@ -1,17 +1,17 @@
 - Possibilité d'utiliser la camera pour les photos des recettes.
 - Suppression fonctionnelle et retour sur home si suppression.✅
 - Retour à la page home après ajout d'un nouvelle recette. ✅
-- Retour à la page de connection après inscription.
+- Retour à la page de connection après inscription. ✅
 - Petit bug dans l'affichage des ingrédient (consultation recette) ✅
 - On ne peut pas mettre d'accents dans l'ajout de recette ✅
 - Clavier cache des éléments✅
 - Champs obligatoires dans l'ajout de recette
 - Éviter de dupliquer le bouton de sauvegarde/ajout
 - Ménage du code (string hardcodée, etc)
-- Vérifier avec le prof s'il est préférable de passer le navController partout ou si on devrait passer le contenu du onClick
+- Vérifier avec le prof s'il est préférable de passer le navController partout ou si on devrait passer le contenu du onClick ✅
 
 # Samia 
-- Clean code (Home , Sign up, login  , modifier, Recettes Récentes, Favorites, all recipes)
+- Clean code (Home , Sign up✅, login, settings✅  , modifier✅, Recettes Récentes, Favorites, all recipes✅)
 - Récupérer les recettes récentes selon la date d'ajout ✅
 - Synchronisation des recettes Après l'ajout ✅
 - Petit bug dans l'affichage des ingrédient (consultation recette)✅
