@@ -18,9 +18,9 @@
 - Assistant(?) ✅
 - Suppresion d'une recette ✅
 - Améliorer l'Assistant sans passer par une API
-- Rester connecter
-- Se déconnecter
-- Page de Paramètres
+- Rester connecter 
+- Se déconnecter ✅
+- Page de Paramètres ✅
 
 
 
