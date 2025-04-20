@@ -1,7 +1,7 @@
-#Présenatation de l'équipe
+# Présenatation de l'équipe
 
-#Olwen
+# Olwen
 
-#Samia
+# Samia
 
-#Francis
+# Francis
