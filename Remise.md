@@ -15,14 +15,14 @@
 - Récupérer les recettes récentes selon la date d'ajout ✅
 - Synchronisation des recettes Après l'ajout ✅
 - Petit bug dans l'affichage des ingrédient (consultation recette)✅
-- Assistant(?) ✅
+- Assistant ✅
 - Suppresion d'une recette ✅
 - Rester connecter ✅
 - Retour à la page de connection après inscription. ✅
 - Se déconnecter ✅
 - Page de Paramètres ✅
-     - Mode sombre (?)
-     - Notifications (?)
+     - Mode sombre ✅
+     - Notifications ✅
 
 # Francis
 
