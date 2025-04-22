@@ -21,6 +21,7 @@ Je pense que comparé au autres j'ai bien moins contribué au projet et j'ai fai
 - Splash screen
 - Connection et inscription
 - Home page
+- Partie fonctionnel de l'ajout/modification et de la consultation
 - Nettoyage du code
 
 ### Autocritique
