@@ -10,6 +10,8 @@ Chaque recettes est attribué a un utilisateur. Lors du lancement de l'applicati
 
 Lors de l'ajout ou la modification on peut mettre une image pour illuster la recette. Pour cela nous avons le choix entre pendre une photo deja présente dans la galerie de notre téléphone ou directement prendre une photo via la camera du téléphone.
 
+Nous avions l'intention d'ajouter une fonctionnalité pour faire défiler l'écran sans le toucher via le capteur de proximité. Malheuresement, le capteur de proximité est une fonction de type boolean : detecte si la main est proche de l'écran ou non et rien d'autre. Donc nous avons exploré d'autres possibilités tel que l'utilisation de la camera avant via une bibliothèque. Cependant, cette option consomme énormement d'énergie nous avons donc abondonné le défilement de l'écran sans le toucher.
+
 ## Structure de l'application
 
 ## Code sensible
