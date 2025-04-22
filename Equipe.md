@@ -4,7 +4,7 @@
 ### Contributions
 
 - Partie visuelle des pages de consultation, de modification/ajout de recettes.
-- Correction de bugs
+- Corrections de bugs
 - Ajout du choix entre galerie et camera pour l'image de la recette
 - Fonctionnement de la camera pour prendre une photo.
 - Rédaction des pages de wiki
@@ -22,6 +22,7 @@ Je pense que comparé au autres j'ai bien moins contribué au projet et j'ai fai
 - Connection et inscription
 - Home page
 - Partie fonctionnel de l'ajout/modification et de la consultation
+- Corrections de bugs
 - Nettoyage du code
 
 ### Autocritique
@@ -34,6 +35,7 @@ Je pense que comparé au autres j'ai bien moins contribué au projet et j'ai fai
 - Recherche
 - Gestion de Firebase
 - Galerie pour les photos
+- Corrections de bugs
 - Nettoyage du code
 
 ### Autocritique
