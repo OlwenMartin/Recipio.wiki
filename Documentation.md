@@ -51,6 +51,8 @@ Ingredient :
 - amount
 - unit
 
-
+Utilisation de Firebase Cloud storage. L'utilisateur est uniquement stocker dans Firebase Storage mais les recettes et ingredients on également des data class dans l'application. 
 
 ## Code sensible
+
+Le code qui est potentiellement sensible est tous le code qui touche à la base de données car peut-être que nos protocoles ne sont pas assez sécurisé.
