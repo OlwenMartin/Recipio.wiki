@@ -1,6 +1,10 @@
 # Présenatation de l'équipe
 
 ## Olwen
+### Expérience initiale
+
+Je n'avais j'amais fais d'application mobile avant et je n'avais jamais entendu parlé de Kotlin ou Jetpack Compose.
+
 ### Contributions
 
 - Partie visuelle des pages de consultation, de modification/ajout de recettes.
