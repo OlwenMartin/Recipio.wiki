@@ -21,13 +21,19 @@ Je pense que comparé au autres j'ai bien moins contribué au projet et j'ai fai
 - Splash screen
 - Connection et inscription
 - Home page
-- Partie fonctionnel de l'ajout/modification et de la consultation
+- pages: allRecipes/favoriteRecipes/recentRecipes
+- Partie fonctionnel de la modification et de la consultation
 - Corrections de bugs
 - Nettoyage du code
+- SettingsPage
+- Chatbot
 
 ### Autocritique
+J’aurais pu mieux organiser mon code dès le départ, ce qui m’aurait évité un gros nettoyage à la fin. J’ai aussi perdu pas mal de temps à suivre des tutoriels sans vraiment retenir l’essentiel sur le moment, mais ces recherches m’ont tout de même permis de découvrir beaucoup de choses et de mieux comprendre comment structurer un projet de manière claire et efficace.
 
+J’ai parfois galéré à résoudre certains bugs, alors qu’avec du recul, il aurait peut-être été plus rapide de tout reprendre à zéro pour voir où est le problème plutôt que de rester bloquer des heures. 
 
+Malgré tout, même si tout n’a pas été optimal, j’ai énormément appris, aussi bien techniquement que sur ma façon de travailler.
 
 ## Francis
 ### Contributions
