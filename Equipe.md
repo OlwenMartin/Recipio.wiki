@@ -34,6 +34,7 @@ Je pense que comparé au autres j'ai bien moins contribué au projet et j'ai fai
 
 - Mise en place de la navigation et viewmodel
 - Partie fonctionnel de l'ajout
+- Pages categories
 - Recherche
 - Gestion de Firebase
 - Galerie pour les photos
