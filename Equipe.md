@@ -36,16 +36,20 @@ J’ai parfois galéré à résoudre certains bugs, alors qu’avec du recul, il
 Malgré tout, même si tout n’a pas été optimal, j’ai énormément appris, aussi bien techniquement que sur ma façon de travailler.
 
 ## Francis
+### Expérience initiale
+J'avais déjà fait une application android.  Toutefois, le tout avait été fait en java, donc bien différent du Kotlin.
+
 ### Contributions
 
 - Mise en place de la navigation et viewmodel
 - Partie fonctionnel de l'ajout
-- Pages categories
+- Pages catégories
 - Recherche
 - Gestion de Firebase
 - Galerie pour les photos
 - Corrections de bugs
 - Nettoyage du code
+- Tests
 
 ### Autocritique
-
+J'aurais aimé pouvoir être plus disponible pour mes coéquipiers lors du projet.  En effet, mon travail à temps plein faisait parfois en sorte que je n'étais pas toujours autant disponibles que je l'aurais voulu.  Au niveau technique, je suis heureux des apprentissages que j'ai fait.  J'étais réticent à apprendre Kotlin au départ, mais je dois avouer que les applications sont beaucoup plus belles avec jetpack compose qu'en java/XML.
