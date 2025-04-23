@@ -16,6 +16,11 @@ Je sais pas si c'est que je sais pas coder ou si c'est mon ordinateur mais ma ve
 Je pense que comparé au autres j'ai bien moins contribué au projet et j'ai fais plutot des ajout mineurs (à part la camera).
 
 ## Samia
+
+### Expérience initiale
+
+Pendant mon stage l'année dernière , j'ai travaillé sur une application avec Vue.js et Firebase qui a été publiée sur les stores . Mais je n'avais jamais travaillé avec Kotlin avant ce projet.
+
 ### Contributions
 
 - Splash screen
